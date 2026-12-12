@@ -1,0 +1,336 @@
+
+
+/* =========================================
+THE CITY TAKEOVER — THE GIRLS' GETAWAY
+Luxury Atlanta Editorial Design
+========================================= */
+
+:root {
+--midnight: #160D12;
+--burgundy: #6B263E;
+--champagne: #D8B68B;
+--ivory: #F7F0EA;
+--plum: #33232B;
+--muted: #B9A9AD;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {
+background: var(--midnight);
+color: var(--ivory);
+font-family: 'DM Sans', sans-serif;
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.site-header {
+min-height: 76px;
+padding: 18px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+background: var(--midnight);
+border-bottom: 1px solid rgba(216,182,139,.2);
+}
+
+.logo {
+color: var(--champagne);
+font-weight: 700;
+letter-spacing: 2px;
+font-size: 14px;
+}
+
+.logo span {
+display: block;
+color: var(--muted);
+font-size: 9px;
+letter-spacing: 4px;
+}
+
+.header-link {
+font-size: 10px;
+letter-spacing: 2px;
+color: var(--champagne);
+}
+
+/* HERO */
+
+.hero {
+min-height: 670px;
+position: relative;
+isolation: isolate;
+display: flex;
+align-items: center;
+padding: 80px 9%;
+overflow: hidden;
+background:
+linear-gradient(90deg, rgba(22,13,18,.96), rgba(22,13,18,.55)),
+url('https://images.unsplash.com/photo-1565373679107-344d7b5f5c7e?auto=format&fit=crop&w=2000&q=85')
+center/cover;
+}
+
+.hero::after {
+content: "";
+position: absolute;
+inset: 0;
+z-index: -1;
+background: linear-gradient(0deg, var(--midnight), transparent 45%);
+}
+
+.hero-content {
+position: relative;
+z-index: 2;
+max-width: 720px;
+}
+
+.eyebrow {
+color: var(--champagne);
+font-size: 10px;
+letter-spacing: 4px;
+font-weight: 700;
+margin-bottom: 22px;
+}
+
+.hero h1 {
+font-family: 'Playfair Display', serif;
+font-size: clamp(60px, 10vw, 112px);
+line-height: .98;
+letter-spacing: -4px;
+margin-bottom: 28px;
+}
+
+.hero h1 span {
+color: var(--champagne);
+font-style: italic;
+}
+
+.hero-subtitle {
+color: var(--ivory);
+font-size: 17px;
+margin-bottom: 34px;
+}
+
+.primary-button {
+display: inline-block;
+padding: 15px 25px;
+background: var(--champagne);
+color: var(--midnight);
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 2px;
+transition: .3s ease;
+}
+
+.primary-button:hover {
+background: var(--ivory);
+transform: translateY(-3px);
+}
+
+.hero-location {
+margin-top: 65px;
+font-size: 9px;
+letter-spacing: 3px;
+color: var(--muted);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+padding: 95px 9%;
+}
+
+h2 {
+font-family: 'Playfair Display', serif;
+font-size: clamp(34px, 5vw, 54px);
+line-height: 1.2;
+margin-bottom: 25px;
+}
+
+.intro {
+max-width: 900px;
+margin: auto;
+text-align: center;
+}
+
+.intro h2 em {
+color: var(--champagne);
+}
+
+.intro > p:last-child {
+max-width: 650px;
+margin: auto;
+color: var(--muted);
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+text-align: center;
+background: var(--plum);
+}
+
+.countdown {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+margin: 40px 0 25px;
+}
+
+.countdown div {
+min-width: 105px;
+padding: 20px;
+border: 1px solid rgba(216,182,139,.4);
+background: rgba(22,13,18,.5);
+}
+
+.countdown strong {
+display: block;
+font-family: 'Playfair Display', serif;
+font-size: 38px;
+color: var(--champagne);
+}
+
+.countdown span {
+font-size: 9px;
+letter-spacing: 2px;
+}
+
+.date-note {
+font-size: 10px;
+color: var(--muted);
+letter-spacing: 3px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin-top: 40px;
+}
+
+.feature-card {
+padding: 30px;
+min-height: 190px;
+background: linear-gradient(145deg, #33232B, #21151B);
+border: 1px solid rgba(216,182,139,.22);
+transition: .3s ease;
+}
+
+.feature-card:hover {
+transform: translateY(-6px);
+border-color: var(--champagne);
+box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.feature-card span {
+color: var(--champagne);
+font-size: 10px;
+letter-spacing: 2px;
+}
+
+.feature-card h3 {
+font-family: 'Playfair Display', serif;
+font-size: 25px;
+margin: 15px 0 10px;
+}
+
+.feature-card p {
+font-size: 13px;
+color: var(--muted);
+}
+
+.feature-section {
+background: #20141B;
+}
+
+.closing {
+text-align: center;
+background: linear-gradient(135deg, #6B263E, #160D12);
+}
+
+.closing h2 {
+font-size: clamp(42px, 7vw, 75px);
+margin-bottom: 35px;
+}
+
+/* FOOTER */
+
+footer {
+padding: 30px 7%;
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 15px;
+background: #10090D;
+color: var(--muted);
+font-size: 9px;
+letter-spacing: 2px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+.site-header {
+padding: 16px 5%;
+}
+
+.header-link {
+font-size: 8px;
+letter-spacing: 1px;
+}
+
+.hero {
+min-height: 590px;
+padding: 65px 7%;
+background-position: 60% center;
+}
+
+.hero h1 {
+letter-spacing: -2px;
+}
+
+.hero-location {
+margin-top: 50px;
+}
+
+.section {
+padding: 70px 7%;
+}
+
+.feature-grid {
+grid-template-columns: 1fr;
+}
+
+.countdown {
+gap: 10px;
+}
+
+.countdown div {
+min-width: 42%;
+padding: 15px 8px;
+}
+
+.countdown strong {
+font-size: 30px;
+}
+
+footer {
+flex-direction: column;
+text-align: center;
+}
+}
