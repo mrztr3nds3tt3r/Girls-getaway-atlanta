@@ -4,16 +4,12 @@ if(arrival){
   if(get("cityTakeoverArrived",false)){
     arrival.remove();
   }else{
-    const finish=()=>{set("cityTakeoverArrived",true);arrival.classList.add("is-gone");document.body.classList.remove("arrival-locked");setTimeout(()=>arrival.remove(),1000)};
+    const finish=()=>{set("cityTakeoverArrived",true);arrival.classList.add("is-gone");document.body.classList.remove("arrival-locked");setTimeout(()=>arrival.remove(),1150)};
     document.body.classList.add("arrival-locked");
-    const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setTimeout(()=>{
-      if(reduced){finish();}
-      else{
-        arrival.classList.add("is-opening");
-        setTimeout(finish,2250);
-      }
-    },1100);
+      arrival.classList.add("is-opening");
+      setTimeout(finish,4700);
+    },350);
   }
 }
 })();
